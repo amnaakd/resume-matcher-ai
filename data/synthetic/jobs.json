@@ -1,0 +1,775 @@
+[
+    {
+        "job_id": "J001",
+        "title": "Backend Developer",
+        "required_skills": [
+            "React",
+            "NodeJS",
+            "JavaScript",
+            "Docker"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-01-26"
+    },
+    {
+        "job_id": "J002",
+        "title": "Full Stack Developer",
+        "required_skills": [
+            "NodeJS"
+        ],
+        "preferred_skills": [
+            "Node.js",
+            "JavaScript"
+        ],
+        "created_at": "2026-02-09"
+    },
+    {
+        "job_id": "J003",
+        "title": "Python Developer",
+        "required_skills": [
+            "JavaScript",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "created_at": "2026-04-16"
+    },
+    {
+        "job_id": "J004",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "NodeJS",
+            "React",
+            "TensorFlow"
+        ],
+        "preferred_skills": [
+            "Node.js",
+            "python "
+        ],
+        "created_at": "2026-03-21"
+    },
+    {
+        "job_id": "J005",
+        "title": "Full Stack Developer",
+        "required_skills": [
+            "React",
+            "SQL",
+            "TensorFlow",
+            "Docker"
+        ],
+        "preferred_skills": [
+            "NodeJS",
+            "FastAPI"
+        ],
+        "created_at": "2026-02-11"
+    },
+    {
+        "job_id": "J006",
+        "title": "AI Engineer",
+        "required_skills": [
+            "Node.js",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "Python",
+            "Docker"
+        ],
+        "created_at": "2026-05-22"
+    },
+    {
+        "job_id": "J007",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Docker"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-01-22"
+    },
+    {
+        "job_id": "J008",
+        "title": "Data Analyst",
+        "required_skills": [
+            "FastAPI",
+            "TensorFlow"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "created_at": "2026-02-26"
+    },
+    {
+        "job_id": "J009",
+        "title": "Full Stack Developer",
+        "required_skills": [
+            "SQL",
+            "Python",
+            "Machine Learning",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "TensorFlow",
+            "React",
+            "JavaScript"
+        ],
+        "created_at": "2026-01-21"
+    },
+    {
+        "job_id": "J010",
+        "title": "AI Engineer",
+        "required_skills": [
+            "React",
+            "Python",
+            "SQL"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-02-07"
+    },
+    {
+        "job_id": "J011",
+        "title": "Python Developer",
+        "required_skills": [
+            "Python",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "React",
+            "Node.js",
+            "SQL"
+        ],
+        "created_at": "2026-01-21"
+    },
+    {
+        "job_id": "J012",
+        "title": "Full Stack Developer",
+        "required_skills": [
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "JavaScript"
+        ],
+        "created_at": "2026-01-29"
+    },
+    {
+        "job_id": "J013",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "React",
+            "FastAPI",
+            "python "
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-04-18"
+    },
+    {
+        "job_id": "J014",
+        "title": "Machine Learning Engineer",
+        "required_skills": [
+            "python ",
+            "NodeJS",
+            "TensorFlow",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "created_at": "2026-03-16"
+    },
+    {
+        "job_id": "J015",
+        "title": "AI Engineer",
+        "required_skills": [
+            "Python",
+            "Node.js",
+            "SQL",
+            "React"
+        ],
+        "preferred_skills": [
+            "JavaScript",
+            "Docker",
+            "python "
+        ],
+        "created_at": "2026-01-18"
+    },
+    {
+        "job_id": "J016",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "Python",
+            "TensorFlow",
+            "SQL"
+        ],
+        "created_at": "2026-01-05"
+    },
+    {
+        "job_id": "J017",
+        "title": "AI Engineer",
+        "required_skills": [
+            "python ",
+            "SQL",
+            "React"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-02-04"
+    },
+    {
+        "job_id": "J018",
+        "title": "Data Scientist",
+        "required_skills": [
+            "SQL"
+        ],
+        "preferred_skills": [
+            "JavaScript",
+            "Docker"
+        ],
+        "created_at": "2026-06-11"
+    },
+    {
+        "job_id": "J019",
+        "title": "Python Developer",
+        "required_skills": [
+            "JavaScript",
+            "python "
+        ],
+        "preferred_skills": [
+            "Python",
+            "Machine Learning",
+            "React"
+        ],
+        "created_at": "2026-02-21"
+    },
+    {
+        "job_id": "J020",
+        "title": "Data Scientist",
+        "required_skills": [
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Node.js",
+            "TensorFlow"
+        ],
+        "created_at": "2026-03-06"
+    },
+    {
+        "job_id": "J021",
+        "title": "AI Engineer",
+        "required_skills": [
+            "NodeJS"
+        ],
+        "preferred_skills": [
+            "FastAPI"
+        ],
+        "created_at": "2026-01-13"
+    },
+    {
+        "job_id": "J022",
+        "title": "Full Stack Developer",
+        "required_skills": [
+            "FastAPI",
+            "python ",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Node.js",
+            "Docker",
+            "Machine Learning"
+        ],
+        "created_at": "2026-03-28"
+    },
+    {
+        "job_id": "J023",
+        "title": "Data Analyst",
+        "required_skills": [
+            "TensorFlow",
+            "NodeJS"
+        ],
+        "preferred_skills": [
+            "Node.js",
+            "FastAPI"
+        ],
+        "created_at": "2026-04-19"
+    },
+    {
+        "job_id": "J024",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "Node.js"
+        ],
+        "created_at": "2026-03-24"
+    },
+    {
+        "job_id": "J025",
+        "title": "Data Scientist",
+        "required_skills": [
+            "python "
+        ],
+        "preferred_skills": [
+            "SQL",
+            "NodeJS"
+        ],
+        "created_at": "2026-06-04"
+    },
+    {
+        "job_id": "J026",
+        "title": "AI Engineer",
+        "required_skills": [
+            "JavaScript",
+            "TensorFlow",
+            "SQL",
+            "Node.js"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-06-07"
+    },
+    {
+        "job_id": "J027",
+        "title": "Machine Learning Engineer",
+        "required_skills": [
+            "FastAPI",
+            "Python",
+            "python ",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "Docker",
+            "Node.js"
+        ],
+        "created_at": "2026-01-08"
+    },
+    {
+        "job_id": "J028",
+        "title": "Machine Learning Engineer",
+        "required_skills": [
+            "Node.js",
+            "TensorFlow"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-01-18"
+    },
+    {
+        "job_id": "J029",
+        "title": "Machine Learning Engineer",
+        "required_skills": [
+            "NodeJS",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "TensorFlow",
+            "Python"
+        ],
+        "created_at": "2026-06-23"
+    },
+    {
+        "job_id": "J030",
+        "title": "AI Engineer",
+        "required_skills": [
+            "SQL",
+            "NodeJS",
+            "TensorFlow",
+            "python "
+        ],
+        "preferred_skills": [
+            "Machine Learning"
+        ],
+        "created_at": "2026-04-12"
+    },
+    {
+        "job_id": "J031",
+        "title": "Python Developer",
+        "required_skills": [
+            "NodeJS",
+            "FastAPI",
+            "React"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-02-17"
+    },
+    {
+        "job_id": "J032",
+        "title": "Data Scientist",
+        "required_skills": [
+            "Docker",
+            "Machine Learning",
+            "NodeJS",
+            "python "
+        ],
+        "preferred_skills": [
+            "Node.js",
+            "React"
+        ],
+        "created_at": "2026-02-24"
+    },
+    {
+        "job_id": "J033",
+        "title": "Data Scientist",
+        "required_skills": [
+            "TensorFlow",
+            "React",
+            "python "
+        ],
+        "preferred_skills": [
+            "JavaScript"
+        ],
+        "created_at": "2026-02-14"
+    },
+    {
+        "job_id": "J034",
+        "title": "Machine Learning Engineer",
+        "required_skills": [
+            "python ",
+            "SQL",
+            "Node.js",
+            "NodeJS"
+        ],
+        "preferred_skills": [
+            "React",
+            "JavaScript"
+        ],
+        "created_at": "2026-04-03"
+    },
+    {
+        "job_id": "J035",
+        "title": "Data Scientist",
+        "required_skills": [
+            "python ",
+            "React"
+        ],
+        "preferred_skills": [
+            "SQL"
+        ],
+        "created_at": "2026-01-07"
+    },
+    {
+        "job_id": "J036",
+        "title": "Data Analyst",
+        "required_skills": [
+            "Docker",
+            "Node.js",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "JavaScript",
+            "FastAPI",
+            "Python"
+        ],
+        "created_at": "2026-03-21"
+    },
+    {
+        "job_id": "J037",
+        "title": "Machine Learning Engineer",
+        "required_skills": [
+            "TensorFlow",
+            "Docker",
+            "Machine Learning",
+            "Node.js"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-03-23"
+    },
+    {
+        "job_id": "J038",
+        "title": "Machine Learning Engineer",
+        "required_skills": [
+            "TensorFlow"
+        ],
+        "preferred_skills": [
+            "Node.js",
+            "SQL",
+            "JavaScript"
+        ],
+        "created_at": "2026-02-03"
+    },
+    {
+        "job_id": "J039",
+        "title": "AI Engineer",
+        "required_skills": [
+            "Docker",
+            "Python",
+            "python ",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "FastAPI",
+            "NodeJS"
+        ],
+        "created_at": "2026-02-27"
+    },
+    {
+        "job_id": "J040",
+        "title": "Backend Developer",
+        "required_skills": [
+            "Docker",
+            "FastAPI",
+            "python "
+        ],
+        "preferred_skills": [
+            "SQL",
+            "TensorFlow"
+        ],
+        "created_at": "2026-02-02"
+    },
+    {
+        "job_id": "J041",
+        "title": "Machine Learning Engineer",
+        "required_skills": [
+            "Node.js",
+            "Docker",
+            "python "
+        ],
+        "preferred_skills": [
+            "React"
+        ],
+        "created_at": "2026-06-18"
+    },
+    {
+        "job_id": "J042",
+        "title": "Python Developer",
+        "required_skills": [
+            "Node.js",
+            "Python",
+            "NodeJS"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-06-14"
+    },
+    {
+        "job_id": "J043",
+        "title": "Data Scientist",
+        "required_skills": [
+            "NodeJS",
+            "React",
+            "Machine Learning"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-06-10"
+    },
+    {
+        "job_id": "J044",
+        "title": "Backend Developer",
+        "required_skills": [
+            "NodeJS",
+            "FastAPI",
+            "TensorFlow"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "created_at": "2026-04-27"
+    },
+    {
+        "job_id": "J045",
+        "title": "Full Stack Developer",
+        "required_skills": [
+            "Python"
+        ],
+        "preferred_skills": [
+            "Docker"
+        ],
+        "created_at": "2026-05-04"
+    },
+    {
+        "job_id": "J046",
+        "title": "Full Stack Developer",
+        "required_skills": [
+            "React",
+            "SQL",
+            "JavaScript",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "Docker",
+            "FastAPI"
+        ],
+        "created_at": "2026-02-03"
+    },
+    {
+        "job_id": "J047",
+        "title": "Data Analyst",
+        "required_skills": [
+            "Docker",
+            "NodeJS",
+            "python "
+        ],
+        "preferred_skills": [
+            "FastAPI",
+            "Node.js"
+        ],
+        "created_at": "2026-03-10"
+    },
+    {
+        "job_id": "J048",
+        "title": "Full Stack Developer",
+        "required_skills": [
+            "React",
+            "JavaScript",
+            "python ",
+            "Python"
+        ],
+        "preferred_skills": [
+            "TensorFlow",
+            "Docker"
+        ],
+        "created_at": "2026-03-05"
+    },
+    {
+        "job_id": "J049",
+        "title": "Data Scientist",
+        "required_skills": [
+            "SQL",
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "React",
+            "JavaScript"
+        ],
+        "created_at": "2026-05-12"
+    },
+    {
+        "job_id": "J050",
+        "title": "Full Stack Developer",
+        "required_skills": [
+            "TensorFlow",
+            "FastAPI",
+            "NodeJS",
+            "Python"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-05-10"
+    },
+    {
+        "job_id": "J051",
+        "title": "Backend Developer",
+        "required_skills": [
+            "React",
+            "NodeJS",
+            "SQL",
+            "Python"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-05-07"
+    },
+    {
+        "job_id": "J052",
+        "title": "Full Stack Developer",
+        "required_skills": [
+            "FastAPI",
+            "Docker",
+            "Python",
+            "python "
+        ],
+        "preferred_skills": [
+            "React",
+            "SQL",
+            "Node.js"
+        ],
+        "created_at": "2026-04-04"
+    },
+    {
+        "job_id": "J053",
+        "title": "Frontend Developer",
+        "required_skills": [
+            "Machine Learning"
+        ],
+        "preferred_skills": [],
+        "created_at": "2026-04-03"
+    },
+    {
+        "job_id": "J054",
+        "title": "Data Analyst",
+        "required_skills": [
+            "python ",
+            "Machine Learning",
+            "Docker"
+        ],
+        "preferred_skills": [
+            "SQL",
+            "Node.js",
+            "NodeJS"
+        ],
+        "created_at": "2026-02-02"
+    },
+    {
+        "job_id": "J055",
+        "title": "AI Engineer",
+        "required_skills": [
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "SQL",
+            "Node.js"
+        ],
+        "created_at": "2026-02-06"
+    },
+    {
+        "job_id": "J056",
+        "title": "Python Developer",
+        "required_skills": [
+            "Node.js",
+            "Docker"
+        ],
+        "preferred_skills": [
+            "NodeJS",
+            "Python",
+            "TensorFlow"
+        ],
+        "created_at": "2026-02-05"
+    },
+    {
+        "job_id": "J057",
+        "title": "AI Engineer",
+        "required_skills": [
+            "TensorFlow",
+            "Docker",
+            "NodeJS"
+        ],
+        "preferred_skills": [
+            "JavaScript"
+        ],
+        "created_at": "2026-06-06"
+    },
+    {
+        "job_id": "J058",
+        "title": "Backend Developer",
+        "required_skills": [
+            "JavaScript",
+            "Machine Learning",
+            "FastAPI"
+        ],
+        "preferred_skills": [
+            "NodeJS",
+            "Docker"
+        ],
+        "created_at": "2026-05-02"
+    },
+    {
+        "job_id": "J059",
+        "title": "Backend Developer",
+        "required_skills": [
+            "SQL"
+        ],
+        "preferred_skills": [
+            "python ",
+            "TensorFlow"
+        ],
+        "created_at": "2026-06-26"
+    },
+    {
+        "job_id": "J060",
+        "title": "Data Scientist",
+        "required_skills": [
+            "Node.js"
+        ],
+        "preferred_skills": [
+            "FastAPI",
+            "React",
+            "Python"
+        ],
+        "created_at": "2026-02-13"
+    }
+]

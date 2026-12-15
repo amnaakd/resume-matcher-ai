@@ -1,0 +1,3097 @@
+[
+    {
+        "candidate_id": "C001",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "python ",
+            "Python",
+            "FastAPI",
+            "React",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: python , Python, FastAPI, React, NodeJS"
+    },
+    {
+        "candidate_id": "C002",
+        "city": "Rawalpindi",
+        "years_exp": 1,
+        "raw_skills": [
+            "Docker",
+            "python ",
+            "Machine Learning",
+            "Python",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: Docker, python , Machine Learning, Python, TensorFlow"
+    },
+    {
+        "candidate_id": "C003",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "Docker"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: Docker"
+    },
+    {
+        "candidate_id": "C004",
+        "city": "Karachi",
+        "years_exp": 8,
+        "raw_skills": [
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: NodeJS"
+    },
+    {
+        "candidate_id": "C005",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": [
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: TensorFlow"
+    },
+    {
+        "candidate_id": "C006",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": [
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: Machine Learning"
+    },
+    {
+        "candidate_id": "C007",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [
+            "React"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: React"
+    },
+    {
+        "candidate_id": "C008",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C009",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": [
+            "SQL",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: SQL, Node.js"
+    },
+    {
+        "candidate_id": "C010",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "TensorFlow",
+            "Docker",
+            "python ",
+            "Machine Learning",
+            "Python"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: TensorFlow, Docker, python , Machine Learning, Python"
+    },
+    {
+        "candidate_id": "C011",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "Node.js",
+            "SQL",
+            "React",
+            "python ",
+            "Python"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: Node.js, SQL, React, python , Python"
+    },
+    {
+        "candidate_id": "C012",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": [],
+        "resume_text": "Software developer with 3 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C013",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [
+            "FastAPI",
+            "TensorFlow",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: FastAPI, TensorFlow, SQL"
+    },
+    {
+        "candidate_id": "C014",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "React",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: React, FastAPI"
+    },
+    {
+        "candidate_id": "C015",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "JavaScript",
+            "Docker",
+            "React",
+            "NodeJS",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: JavaScript, Docker, React, NodeJS, Node.js"
+    },
+    {
+        "candidate_id": "C016",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [
+            "Docker",
+            "React",
+            "SQL",
+            "Python",
+            "python "
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: Docker, React, SQL, Python, python "
+    },
+    {
+        "candidate_id": "C017",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [
+            "FastAPI",
+            "python ",
+            "React"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: FastAPI, python , React"
+    },
+    {
+        "candidate_id": "C018",
+        "city": "Rawalpindi",
+        "years_exp": 2,
+        "raw_skills": [
+            "TensorFlow",
+            "Machine Learning",
+            "NodeJS",
+            "JavaScript",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: TensorFlow, Machine Learning, NodeJS, JavaScript, Docker"
+    },
+    {
+        "candidate_id": "C019",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "Docker",
+            "NodeJS",
+            "FastAPI",
+            "Machine Learning",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: Docker, NodeJS, FastAPI, Machine Learning, Node.js"
+    },
+    {
+        "candidate_id": "C020",
+        "city": "Karachi",
+        "years_exp": 8,
+        "raw_skills": [
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: JavaScript"
+    },
+    {
+        "candidate_id": "C021",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [],
+        "resume_text": "Software developer with 0 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C022",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": [
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: NodeJS"
+    },
+    {
+        "candidate_id": "C023",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "python ",
+            "Machine Learning",
+            "Node.js",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: python , Machine Learning, Node.js, TensorFlow"
+    },
+    {
+        "candidate_id": "C024",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [
+            "Python",
+            "python ",
+            "Docker",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: Python, python , Docker, FastAPI"
+    },
+    {
+        "candidate_id": "C025",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "Machine Learning",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Machine Learning, JavaScript"
+    },
+    {
+        "candidate_id": "C026",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "FastAPI",
+            "Docker",
+            "JavaScript",
+            "python ",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: FastAPI, Docker, JavaScript, python , Machine Learning"
+    },
+    {
+        "candidate_id": "C027",
+        "city": "Peshawar",
+        "years_exp": 8,
+        "raw_skills": [
+            "React",
+            "JavaScript",
+            "SQL",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: React, JavaScript, SQL, Node.js"
+    },
+    {
+        "candidate_id": "C028",
+        "city": "Karachi",
+        "years_exp": 5,
+        "raw_skills": [],
+        "resume_text": "Software developer with 5 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C029",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [],
+        "resume_text": "Software developer with 1 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C030",
+        "city": "Peshawar",
+        "years_exp": 3,
+        "raw_skills": [
+            "React",
+            "Python"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: React, Python"
+    },
+    {
+        "candidate_id": "C031",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [],
+        "resume_text": "Software developer with 1 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C032",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [],
+        "resume_text": "Software developer with 8 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C033",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: NodeJS"
+    },
+    {
+        "candidate_id": "C034",
+        "city": "Peshawar",
+        "years_exp": 8,
+        "raw_skills": [
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: FastAPI"
+    },
+    {
+        "candidate_id": "C035",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "React",
+            "Docker",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: React, Docker, NodeJS"
+    },
+    {
+        "candidate_id": "C036",
+        "city": "Rawalpindi",
+        "years_exp": 3,
+        "raw_skills": [
+            "NodeJS",
+            "SQL",
+            "TensorFlow",
+            "Docker",
+            "Python"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: NodeJS, SQL, TensorFlow, Docker, Python"
+    },
+    {
+        "candidate_id": "C037",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [],
+        "resume_text": "Software developer with 5 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C038",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": [
+            "Docker",
+            "React",
+            "Node.js",
+            "Python"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: Docker, React, Node.js, Python"
+    },
+    {
+        "candidate_id": "C039",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [
+            "python "
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: python "
+    },
+    {
+        "candidate_id": "C040",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [],
+        "resume_text": "Software developer with 8 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C041",
+        "city": "Peshawar",
+        "years_exp": 3,
+        "raw_skills": [
+            "NodeJS",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: NodeJS, TensorFlow"
+    },
+    {
+        "candidate_id": "C042",
+        "city": "Rawalpindi",
+        "years_exp": 7,
+        "raw_skills": [
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Node.js"
+    },
+    {
+        "candidate_id": "C043",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [
+            "Machine Learning",
+            "React",
+            "python "
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: Machine Learning, React, python "
+    },
+    {
+        "candidate_id": "C044",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "Machine Learning",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Machine Learning, NodeJS"
+    },
+    {
+        "candidate_id": "C045",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [
+            "NodeJS",
+            "python ",
+            "Python",
+            "Machine Learning",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: NodeJS, python , Python, Machine Learning, SQL"
+    },
+    {
+        "candidate_id": "C046",
+        "city": "Peshawar",
+        "years_exp": 3,
+        "raw_skills": [
+            "React"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: React"
+    },
+    {
+        "candidate_id": "C047",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "JavaScript",
+            "Machine Learning",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: JavaScript, Machine Learning, NodeJS"
+    },
+    {
+        "candidate_id": "C048",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "python "
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: python "
+    },
+    {
+        "candidate_id": "C049",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [],
+        "resume_text": "Software developer with 0 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C050",
+        "city": "Rawalpindi",
+        "years_exp": 1,
+        "raw_skills": [],
+        "resume_text": "Software developer with 1 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C051",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Machine Learning"
+    },
+    {
+        "candidate_id": "C052",
+        "city": "Rawalpindi",
+        "years_exp": 0,
+        "raw_skills": [
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: Machine Learning"
+    },
+    {
+        "candidate_id": "C053",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [
+            "Python",
+            "Machine Learning",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Python, Machine Learning, FastAPI"
+    },
+    {
+        "candidate_id": "C054",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "Docker",
+            "TensorFlow",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: Docker, TensorFlow, JavaScript"
+    },
+    {
+        "candidate_id": "C055",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "Python"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: Python"
+    },
+    {
+        "candidate_id": "C056",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [
+            "SQL",
+            "Python",
+            "Node.js",
+            "TensorFlow",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: SQL, Python, Node.js, TensorFlow, FastAPI"
+    },
+    {
+        "candidate_id": "C057",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [],
+        "resume_text": "Software developer with 8 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C058",
+        "city": "Rawalpindi",
+        "years_exp": 1,
+        "raw_skills": [
+            "python "
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: python "
+    },
+    {
+        "candidate_id": "C059",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "python ",
+            "Node.js",
+            "React"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: python , Node.js, React"
+    },
+    {
+        "candidate_id": "C060",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C061",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [
+            "Docker",
+            "SQL",
+            "FastAPI",
+            "React"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: Docker, SQL, FastAPI, React"
+    },
+    {
+        "candidate_id": "C062",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "Machine Learning",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Machine Learning, JavaScript"
+    },
+    {
+        "candidate_id": "C063",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "python ",
+            "Python"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: python , Python"
+    },
+    {
+        "candidate_id": "C064",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "python ",
+            "NodeJS",
+            "Docker",
+            "React"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: python , NodeJS, Docker, React"
+    },
+    {
+        "candidate_id": "C065",
+        "city": "Rawalpindi",
+        "years_exp": 1,
+        "raw_skills": [
+            "SQL"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: SQL"
+    },
+    {
+        "candidate_id": "C066",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "FastAPI",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: FastAPI, JavaScript"
+    },
+    {
+        "candidate_id": "C067",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "FastAPI",
+            "Node.js",
+            "Docker",
+            "Python",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: FastAPI, Node.js, Docker, Python, SQL"
+    },
+    {
+        "candidate_id": "C068",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [
+            "python ",
+            "JavaScript",
+            "FastAPI",
+            "NodeJS",
+            "Python"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: python , JavaScript, FastAPI, NodeJS, Python"
+    },
+    {
+        "candidate_id": "C069",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "FastAPI",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: FastAPI, Node.js"
+    },
+    {
+        "candidate_id": "C070",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: NodeJS"
+    },
+    {
+        "candidate_id": "C071",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "FastAPI",
+            "Python",
+            "python "
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: FastAPI, Python, python "
+    },
+    {
+        "candidate_id": "C072",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [],
+        "resume_text": "Software developer with 0 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C073",
+        "city": "Rawalpindi",
+        "years_exp": 4,
+        "raw_skills": [
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: NodeJS"
+    },
+    {
+        "candidate_id": "C074",
+        "city": "Rawalpindi",
+        "years_exp": 1,
+        "raw_skills": [
+            "TensorFlow",
+            "Docker",
+            "Machine Learning",
+            "Python",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: TensorFlow, Docker, Machine Learning, Python, NodeJS"
+    },
+    {
+        "candidate_id": "C075",
+        "city": "Rawalpindi",
+        "years_exp": 6,
+        "raw_skills": [
+            "Python",
+            "SQL",
+            "Docker",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: Python, SQL, Docker, JavaScript"
+    },
+    {
+        "candidate_id": "C076",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [],
+        "resume_text": "Software developer with 4 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C077",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [],
+        "resume_text": "Software developer with 5 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C078",
+        "city": "Rawalpindi",
+        "years_exp": 2,
+        "raw_skills": [
+            "React",
+            "python ",
+            "SQL",
+            "Machine Learning",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: React, python , SQL, Machine Learning, FastAPI"
+    },
+    {
+        "candidate_id": "C079",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: JavaScript"
+    },
+    {
+        "candidate_id": "C080",
+        "city": "Rawalpindi",
+        "years_exp": 6,
+        "raw_skills": [
+            "SQL"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: SQL"
+    },
+    {
+        "candidate_id": "C081",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "JavaScript",
+            "python "
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: JavaScript, python "
+    },
+    {
+        "candidate_id": "C082",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": [
+            "React",
+            "NodeJS",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: React, NodeJS, TensorFlow"
+    },
+    {
+        "candidate_id": "C083",
+        "city": "Rawalpindi",
+        "years_exp": 0,
+        "raw_skills": [
+            "React"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: React"
+    },
+    {
+        "candidate_id": "C084",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [
+            "SQL",
+            "FastAPI",
+            "python "
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: SQL, FastAPI, python "
+    },
+    {
+        "candidate_id": "C085",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [
+            "Docker",
+            "Machine Learning",
+            "NodeJS",
+            "SQL",
+            "Python"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: Docker, Machine Learning, NodeJS, SQL, Python"
+    },
+    {
+        "candidate_id": "C086",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": [
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Node.js"
+    },
+    {
+        "candidate_id": "C087",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C088",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "SQL",
+            "Machine Learning",
+            "Docker",
+            "python ",
+            "React"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: SQL, Machine Learning, Docker, python , React"
+    },
+    {
+        "candidate_id": "C089",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C090",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [
+            "Docker",
+            "React",
+            "SQL",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: Docker, React, SQL, Machine Learning"
+    },
+    {
+        "candidate_id": "C091",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "SQL",
+            "python ",
+            "FastAPI",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: SQL, python , FastAPI, Docker"
+    },
+    {
+        "candidate_id": "C092",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "FastAPI",
+            "Docker",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: FastAPI, Docker, JavaScript"
+    },
+    {
+        "candidate_id": "C093",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [
+            "Machine Learning",
+            "JavaScript",
+            "FastAPI",
+            "NodeJS",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: Machine Learning, JavaScript, FastAPI, NodeJS, Docker"
+    },
+    {
+        "candidate_id": "C094",
+        "city": "Karachi",
+        "years_exp": 5,
+        "raw_skills": [
+            "React",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: React, Machine Learning"
+    },
+    {
+        "candidate_id": "C095",
+        "city": "Rawalpindi",
+        "years_exp": 7,
+        "raw_skills": [
+            "TensorFlow",
+            "React",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: TensorFlow, React, Docker"
+    },
+    {
+        "candidate_id": "C096",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "python ",
+            "FastAPI",
+            "Docker",
+            "SQL",
+            "Python"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: python , FastAPI, Docker, SQL, Python"
+    },
+    {
+        "candidate_id": "C097",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "React"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: React"
+    },
+    {
+        "candidate_id": "C098",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [],
+        "resume_text": "Software developer with 3 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C099",
+        "city": "Karachi",
+        "years_exp": 6,
+        "raw_skills": [
+            "python ",
+            "TensorFlow",
+            "Machine Learning",
+            "React"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: python , TensorFlow, Machine Learning, React"
+    },
+    {
+        "candidate_id": "C100",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [
+            "React",
+            "JavaScript",
+            "Python"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: React, JavaScript, Python"
+    },
+    {
+        "candidate_id": "C101",
+        "city": "Karachi",
+        "years_exp": 8,
+        "raw_skills": [
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: JavaScript"
+    },
+    {
+        "candidate_id": "C102",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [],
+        "resume_text": "Software developer with 8 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C103",
+        "city": "Rawalpindi",
+        "years_exp": 7,
+        "raw_skills": [],
+        "resume_text": "Software developer with 7 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C104",
+        "city": "Karachi",
+        "years_exp": 5,
+        "raw_skills": [
+            "NodeJS",
+            "Docker",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: NodeJS, Docker, Node.js"
+    },
+    {
+        "candidate_id": "C105",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": [
+            "Docker",
+            "Machine Learning",
+            "NodeJS",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: Docker, Machine Learning, NodeJS, TensorFlow"
+    },
+    {
+        "candidate_id": "C106",
+        "city": "Karachi",
+        "years_exp": 8,
+        "raw_skills": [
+            "FastAPI",
+            "React",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: FastAPI, React, NodeJS"
+    },
+    {
+        "candidate_id": "C107",
+        "city": "Rawalpindi",
+        "years_exp": 4,
+        "raw_skills": [
+            "React",
+            "FastAPI",
+            "TensorFlow",
+            "python ",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: React, FastAPI, TensorFlow, python , SQL"
+    },
+    {
+        "candidate_id": "C108",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "SQL",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: SQL, NodeJS"
+    },
+    {
+        "candidate_id": "C109",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: JavaScript"
+    },
+    {
+        "candidate_id": "C110",
+        "city": "Peshawar",
+        "years_exp": 5,
+        "raw_skills": [
+            "JavaScript",
+            "React",
+            "python ",
+            "Machine Learning",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: JavaScript, React, python , Machine Learning, Node.js"
+    },
+    {
+        "candidate_id": "C111",
+        "city": "Karachi",
+        "years_exp": 6,
+        "raw_skills": [
+            "Machine Learning",
+            "Python",
+            "React"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: Machine Learning, Python, React"
+    },
+    {
+        "candidate_id": "C112",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [
+            "Python",
+            "Node.js",
+            "Machine Learning",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: Python, Node.js, Machine Learning, TensorFlow"
+    },
+    {
+        "candidate_id": "C113",
+        "city": "Peshawar",
+        "years_exp": 8,
+        "raw_skills": [
+            "Machine Learning",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: Machine Learning, NodeJS"
+    },
+    {
+        "candidate_id": "C114",
+        "city": "Karachi",
+        "years_exp": 6,
+        "raw_skills": [
+            "React",
+            "TensorFlow",
+            "NodeJS",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: React, TensorFlow, NodeJS, FastAPI"
+    },
+    {
+        "candidate_id": "C115",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C116",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "NodeJS",
+            "Machine Learning",
+            "JavaScript",
+            "TensorFlow",
+            "python "
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: NodeJS, Machine Learning, JavaScript, TensorFlow, python "
+    },
+    {
+        "candidate_id": "C117",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [
+            "Node.js",
+            "NodeJS",
+            "Python"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: Node.js, NodeJS, Python"
+    },
+    {
+        "candidate_id": "C118",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: TensorFlow"
+    },
+    {
+        "candidate_id": "C119",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "Machine Learning",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: Machine Learning, SQL"
+    },
+    {
+        "candidate_id": "C120",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "SQL",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: SQL, Machine Learning"
+    },
+    {
+        "candidate_id": "C121",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "python ",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: python , TensorFlow"
+    },
+    {
+        "candidate_id": "C122",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [],
+        "resume_text": "Software developer with 5 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C123",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "python ",
+            "Python",
+            "Node.js",
+            "React",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: python , Python, Node.js, React, NodeJS"
+    },
+    {
+        "candidate_id": "C124",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": [
+            "React"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: React"
+    },
+    {
+        "candidate_id": "C125",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [
+            "python ",
+            "Node.js",
+            "React",
+            "TensorFlow",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: python , Node.js, React, TensorFlow, SQL"
+    },
+    {
+        "candidate_id": "C126",
+        "city": "Rawalpindi",
+        "years_exp": 1,
+        "raw_skills": [
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: Node.js"
+    },
+    {
+        "candidate_id": "C127",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [
+            "python ",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: python , Node.js"
+    },
+    {
+        "candidate_id": "C128",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "NodeJS",
+            "Machine Learning",
+            "Node.js",
+            "React"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: NodeJS, Machine Learning, Node.js, React"
+    },
+    {
+        "candidate_id": "C129",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "NodeJS",
+            "React",
+            "python ",
+            "FastAPI",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: NodeJS, React, python , FastAPI, Machine Learning"
+    },
+    {
+        "candidate_id": "C130",
+        "city": "Peshawar",
+        "years_exp": 5,
+        "raw_skills": [],
+        "resume_text": "Software developer with 5 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C131",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "NodeJS",
+            "SQL",
+            "python "
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: NodeJS, SQL, python "
+    },
+    {
+        "candidate_id": "C132",
+        "city": "Karachi",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C133",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C134",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "TensorFlow",
+            "JavaScript",
+            "Machine Learning",
+            "Node.js",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: TensorFlow, JavaScript, Machine Learning, Node.js, SQL"
+    },
+    {
+        "candidate_id": "C135",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [
+            "Docker",
+            "TensorFlow",
+            "Node.js",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Docker, TensorFlow, Node.js, Machine Learning"
+    },
+    {
+        "candidate_id": "C136",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "python "
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: python "
+    },
+    {
+        "candidate_id": "C137",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: TensorFlow"
+    },
+    {
+        "candidate_id": "C138",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [],
+        "resume_text": "Software developer with 7 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C139",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: TensorFlow"
+    },
+    {
+        "candidate_id": "C140",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "SQL",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: SQL, FastAPI"
+    },
+    {
+        "candidate_id": "C141",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [],
+        "resume_text": "Software developer with 8 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C142",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [],
+        "resume_text": "Software developer with 3 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C143",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "Docker",
+            "React",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Docker, React, TensorFlow"
+    },
+    {
+        "candidate_id": "C144",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [],
+        "resume_text": "Software developer with 1 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C145",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: Machine Learning"
+    },
+    {
+        "candidate_id": "C146",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "Node.js",
+            "SQL",
+            "TensorFlow",
+            "NodeJS",
+            "React"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: Node.js, SQL, TensorFlow, NodeJS, React"
+    },
+    {
+        "candidate_id": "C147",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [
+            "TensorFlow",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: TensorFlow, FastAPI"
+    },
+    {
+        "candidate_id": "C148",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "python "
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: python "
+    },
+    {
+        "candidate_id": "C149",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [],
+        "resume_text": "Software developer with 8 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C150",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [
+            "React"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: React"
+    },
+    {
+        "candidate_id": "C151",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "Node.js",
+            "Docker",
+            "FastAPI",
+            "python ",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: Node.js, Docker, FastAPI, python , Machine Learning"
+    },
+    {
+        "candidate_id": "C152",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [
+            "SQL"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: SQL"
+    },
+    {
+        "candidate_id": "C153",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [],
+        "resume_text": "Software developer with 8 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C154",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "Python",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: Python, NodeJS"
+    },
+    {
+        "candidate_id": "C155",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "JavaScript",
+            "TensorFlow",
+            "python ",
+            "Python",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: JavaScript, TensorFlow, python , Python, FastAPI"
+    },
+    {
+        "candidate_id": "C156",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [
+            "TensorFlow",
+            "SQL",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: TensorFlow, SQL, JavaScript"
+    },
+    {
+        "candidate_id": "C157",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "python ",
+            "NodeJS",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: python , NodeJS, Machine Learning"
+    },
+    {
+        "candidate_id": "C158",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": [
+            "NodeJS",
+            "Python",
+            "JavaScript",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: NodeJS, Python, JavaScript, Docker"
+    },
+    {
+        "candidate_id": "C159",
+        "city": "Karachi",
+        "years_exp": 8,
+        "raw_skills": [
+            "python "
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: python "
+    },
+    {
+        "candidate_id": "C160",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "Node.js",
+            "NodeJS",
+            "React",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Node.js, NodeJS, React, Machine Learning"
+    },
+    {
+        "candidate_id": "C161",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "Node.js",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Node.js, Machine Learning"
+    },
+    {
+        "candidate_id": "C162",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "Python",
+            "Node.js",
+            "python ",
+            "React"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: Python, Node.js, python , React"
+    },
+    {
+        "candidate_id": "C163",
+        "city": "Rawalpindi",
+        "years_exp": 1,
+        "raw_skills": [
+            "python ",
+            "JavaScript",
+            "React",
+            "Node.js",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: python , JavaScript, React, Node.js, FastAPI"
+    },
+    {
+        "candidate_id": "C164",
+        "city": "Karachi",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C165",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [
+            "Node.js",
+            "TensorFlow",
+            "FastAPI",
+            "Python",
+            "python "
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Node.js, TensorFlow, FastAPI, Python, python "
+    },
+    {
+        "candidate_id": "C166",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "TensorFlow",
+            "python ",
+            "React",
+            "FastAPI",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: TensorFlow, python , React, FastAPI, Machine Learning"
+    },
+    {
+        "candidate_id": "C167",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [],
+        "resume_text": "Software developer with 8 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C168",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [
+            "JavaScript",
+            "FastAPI",
+            "NodeJS",
+            "python ",
+            "Python"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: JavaScript, FastAPI, NodeJS, python , Python"
+    },
+    {
+        "candidate_id": "C169",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [
+            "Node.js",
+            "FastAPI",
+            "TensorFlow",
+            "python "
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Node.js, FastAPI, TensorFlow, python "
+    },
+    {
+        "candidate_id": "C170",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "Machine Learning",
+            "FastAPI",
+            "Docker",
+            "TensorFlow",
+            "React"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: Machine Learning, FastAPI, Docker, TensorFlow, React"
+    },
+    {
+        "candidate_id": "C171",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C172",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [
+            "FastAPI",
+            "Python",
+            "python ",
+            "React"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: FastAPI, Python, python , React"
+    },
+    {
+        "candidate_id": "C173",
+        "city": "Rawalpindi",
+        "years_exp": 4,
+        "raw_skills": [
+            "Python",
+            "JavaScript",
+            "TensorFlow",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Python, JavaScript, TensorFlow, Docker"
+    },
+    {
+        "candidate_id": "C174",
+        "city": "Karachi",
+        "years_exp": 5,
+        "raw_skills": [
+            "Machine Learning",
+            "TensorFlow",
+            "python ",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: Machine Learning, TensorFlow, python , Node.js"
+    },
+    {
+        "candidate_id": "C175",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [
+            "SQL",
+            "python "
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: SQL, python "
+    },
+    {
+        "candidate_id": "C176",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "TensorFlow",
+            "FastAPI",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: TensorFlow, FastAPI, Machine Learning"
+    },
+    {
+        "candidate_id": "C177",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [
+            "python ",
+            "SQL",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: python , SQL, FastAPI"
+    },
+    {
+        "candidate_id": "C178",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "Docker",
+            "Python",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Docker, Python, NodeJS"
+    },
+    {
+        "candidate_id": "C179",
+        "city": "Peshawar",
+        "years_exp": 3,
+        "raw_skills": [],
+        "resume_text": "Software developer with 3 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C180",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "Node.js",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Node.js, TensorFlow"
+    },
+    {
+        "candidate_id": "C181",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: FastAPI"
+    },
+    {
+        "candidate_id": "C182",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": [
+            "TensorFlow",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: TensorFlow, NodeJS"
+    },
+    {
+        "candidate_id": "C183",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "Node.js",
+            "React",
+            "JavaScript",
+            "FastAPI",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: Node.js, React, JavaScript, FastAPI, TensorFlow"
+    },
+    {
+        "candidate_id": "C184",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "python ",
+            "React",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: python , React, NodeJS"
+    },
+    {
+        "candidate_id": "C185",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "JavaScript",
+            "TensorFlow",
+            "FastAPI",
+            "Docker",
+            "React"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: JavaScript, TensorFlow, FastAPI, Docker, React"
+    },
+    {
+        "candidate_id": "C186",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: TensorFlow"
+    },
+    {
+        "candidate_id": "C187",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "React",
+            "Node.js",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: React, Node.js, Docker"
+    },
+    {
+        "candidate_id": "C188",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "Machine Learning",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: Machine Learning, SQL"
+    },
+    {
+        "candidate_id": "C189",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [],
+        "resume_text": "Software developer with 4 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C190",
+        "city": "Karachi",
+        "years_exp": 8,
+        "raw_skills": [
+            "Node.js",
+            "TensorFlow",
+            "JavaScript",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: Node.js, TensorFlow, JavaScript, NodeJS"
+    },
+    {
+        "candidate_id": "C191",
+        "city": "Karachi",
+        "years_exp": 8,
+        "raw_skills": [
+            "SQL",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: SQL, Docker"
+    },
+    {
+        "candidate_id": "C192",
+        "city": "Rawalpindi",
+        "years_exp": 6,
+        "raw_skills": [
+            "SQL",
+            "React",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: SQL, React, Node.js"
+    },
+    {
+        "candidate_id": "C193",
+        "city": "Karachi",
+        "years_exp": 6,
+        "raw_skills": [
+            "Python",
+            "SQL",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: Python, SQL, TensorFlow"
+    },
+    {
+        "candidate_id": "C194",
+        "city": "Peshawar",
+        "years_exp": 8,
+        "raw_skills": [
+            "NodeJS",
+            "JavaScript",
+            "TensorFlow",
+            "Python",
+            "python "
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: NodeJS, JavaScript, TensorFlow, Python, python "
+    },
+    {
+        "candidate_id": "C195",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "python ",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: python , TensorFlow"
+    },
+    {
+        "candidate_id": "C196",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "Python",
+            "JavaScript",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: Python, JavaScript, Machine Learning"
+    },
+    {
+        "candidate_id": "C197",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [
+            "FastAPI",
+            "SQL",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: FastAPI, SQL, Machine Learning"
+    },
+    {
+        "candidate_id": "C198",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "Docker",
+            "Machine Learning",
+            "SQL",
+            "TensorFlow",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: Docker, Machine Learning, SQL, TensorFlow, Node.js"
+    },
+    {
+        "candidate_id": "C199",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [
+            "python ",
+            "React",
+            "FastAPI",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: python , React, FastAPI, Node.js"
+    },
+    {
+        "candidate_id": "C200",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [],
+        "resume_text": "Software developer with 1 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C201",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: FastAPI"
+    },
+    {
+        "candidate_id": "C202",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": [
+            "Python",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: Python, FastAPI"
+    },
+    {
+        "candidate_id": "C203",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "JavaScript",
+            "React",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: JavaScript, React, Docker"
+    },
+    {
+        "candidate_id": "C204",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "JavaScript",
+            "NodeJS",
+            "Node.js",
+            "python ",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: JavaScript, NodeJS, Node.js, python , FastAPI"
+    },
+    {
+        "candidate_id": "C205",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "React",
+            "TensorFlow",
+            "JavaScript",
+            "NodeJS",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: React, TensorFlow, JavaScript, NodeJS, Node.js"
+    },
+    {
+        "candidate_id": "C206",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [
+            "NodeJS",
+            "Python"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: NodeJS, Python"
+    },
+    {
+        "candidate_id": "C207",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "Docker",
+            "JavaScript",
+            "python ",
+            "TensorFlow",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Docker, JavaScript, python , TensorFlow, Node.js"
+    },
+    {
+        "candidate_id": "C208",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "FastAPI",
+            "TensorFlow",
+            "NodeJS",
+            "React",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: FastAPI, TensorFlow, NodeJS, React, Node.js"
+    },
+    {
+        "candidate_id": "C209",
+        "city": "Peshawar",
+        "years_exp": 5,
+        "raw_skills": [
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: Machine Learning"
+    },
+    {
+        "candidate_id": "C210",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "FastAPI",
+            "Python"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: FastAPI, Python"
+    },
+    {
+        "candidate_id": "C211",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [],
+        "resume_text": "Software developer with 0 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C212",
+        "city": "Peshawar",
+        "years_exp": 3,
+        "raw_skills": [
+            "TensorFlow",
+            "FastAPI",
+            "React",
+            "SQL",
+            "python "
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: TensorFlow, FastAPI, React, SQL, python "
+    },
+    {
+        "candidate_id": "C213",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": [
+            "NodeJS",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: NodeJS, JavaScript"
+    },
+    {
+        "candidate_id": "C214",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [
+            "TensorFlow",
+            "Python"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: TensorFlow, Python"
+    },
+    {
+        "candidate_id": "C215",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [],
+        "resume_text": "Software developer with 4 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C216",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "Machine Learning",
+            "JavaScript",
+            "React",
+            "Node.js",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: Machine Learning, JavaScript, React, Node.js, NodeJS"
+    },
+    {
+        "candidate_id": "C217",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [
+            "Docker",
+            "FastAPI",
+            "JavaScript",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Docker, FastAPI, JavaScript, Node.js"
+    },
+    {
+        "candidate_id": "C218",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "SQL",
+            "python ",
+            "TensorFlow",
+            "Node.js",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: SQL, python , TensorFlow, Node.js, Docker"
+    },
+    {
+        "candidate_id": "C219",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "SQL",
+            "python ",
+            "Machine Learning",
+            "Python"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: SQL, python , Machine Learning, Python"
+    },
+    {
+        "candidate_id": "C220",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [],
+        "resume_text": "Software developer with 7 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C221",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "NodeJS",
+            "FastAPI",
+            "Machine Learning",
+            "SQL",
+            "Python"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: NodeJS, FastAPI, Machine Learning, SQL, Python"
+    },
+    {
+        "candidate_id": "C222",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [],
+        "resume_text": "Software developer with 8 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C223",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "React",
+            "python ",
+            "TensorFlow",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: React, python , TensorFlow, FastAPI"
+    },
+    {
+        "candidate_id": "C224",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [
+            "Python"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: Python"
+    },
+    {
+        "candidate_id": "C225",
+        "city": "Rawalpindi",
+        "years_exp": 8,
+        "raw_skills": [
+            "python ",
+            "NodeJS",
+            "React"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: python , NodeJS, React"
+    },
+    {
+        "candidate_id": "C226",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "TensorFlow",
+            "SQL",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: TensorFlow, SQL, Docker"
+    },
+    {
+        "candidate_id": "C227",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "JavaScript",
+            "Machine Learning",
+            "python ",
+            "TensorFlow",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: JavaScript, Machine Learning, python , TensorFlow, FastAPI"
+    },
+    {
+        "candidate_id": "C228",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [],
+        "resume_text": "Software developer with 5 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C229",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [
+            "TensorFlow",
+            "React",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: TensorFlow, React, SQL"
+    },
+    {
+        "candidate_id": "C230",
+        "city": "Rawalpindi",
+        "years_exp": 4,
+        "raw_skills": [
+            "NodeJS",
+            "SQL",
+            "Python",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: NodeJS, SQL, Python, Machine Learning"
+    },
+    {
+        "candidate_id": "C231",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [],
+        "resume_text": "Software developer with 7 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C232",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [
+            "React",
+            "Node.js",
+            "Python",
+            "Docker",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: React, Node.js, Python, Docker, Machine Learning"
+    },
+    {
+        "candidate_id": "C233",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": [
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: Node.js"
+    },
+    {
+        "candidate_id": "C234",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [
+            "React",
+            "Node.js",
+            "NodeJS",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: React, Node.js, NodeJS, Docker"
+    },
+    {
+        "candidate_id": "C235",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "Python",
+            "FastAPI",
+            "JavaScript",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: Python, FastAPI, JavaScript, Docker"
+    },
+    {
+        "candidate_id": "C236",
+        "city": "Rawalpindi",
+        "years_exp": 0,
+        "raw_skills": [
+            "python "
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: python "
+    },
+    {
+        "candidate_id": "C237",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [],
+        "resume_text": "Software developer with 5 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C238",
+        "city": "Rawalpindi",
+        "years_exp": 0,
+        "raw_skills": [
+            "SQL",
+            "Python",
+            "JavaScript",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: SQL, Python, JavaScript, FastAPI"
+    },
+    {
+        "candidate_id": "C239",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [
+            "Machine Learning",
+            "Docker",
+            "python ",
+            "Node.js",
+            "React"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Machine Learning, Docker, python , Node.js, React"
+    },
+    {
+        "candidate_id": "C240",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "Node.js",
+            "python ",
+            "TensorFlow",
+            "React"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: Node.js, python , TensorFlow, React"
+    },
+    {
+        "candidate_id": "C241",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": [
+            "TensorFlow",
+            "Python"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: TensorFlow, Python"
+    },
+    {
+        "candidate_id": "C242",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "Machine Learning",
+            "python ",
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Machine Learning, python , TensorFlow"
+    },
+    {
+        "candidate_id": "C243",
+        "city": "Peshawar",
+        "years_exp": 5,
+        "raw_skills": [],
+        "resume_text": "Software developer with 5 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C244",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [
+            "python "
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: python "
+    },
+    {
+        "candidate_id": "C245",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "NodeJS",
+            "Node.js",
+            "Docker",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: NodeJS, Node.js, Docker, SQL"
+    },
+    {
+        "candidate_id": "C246",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": [
+            "FastAPI",
+            "TensorFlow",
+            "Docker",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: FastAPI, TensorFlow, Docker, Machine Learning"
+    },
+    {
+        "candidate_id": "C247",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "NodeJS",
+            "Docker",
+            "React",
+            "Machine Learning",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: NodeJS, Docker, React, Machine Learning, Node.js"
+    },
+    {
+        "candidate_id": "C248",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "TensorFlow",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: TensorFlow, Machine Learning"
+    },
+    {
+        "candidate_id": "C249",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [
+            "Machine Learning",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Machine Learning, SQL"
+    },
+    {
+        "candidate_id": "C250",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: NodeJS"
+    },
+    {
+        "candidate_id": "C251",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": [],
+        "resume_text": "Software developer with 1 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C252",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "python ",
+            "SQL",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: python , SQL, JavaScript"
+    },
+    {
+        "candidate_id": "C253",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "Docker",
+            "NodeJS",
+            "SQL",
+            "python "
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: Docker, NodeJS, SQL, python "
+    },
+    {
+        "candidate_id": "C254",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "Machine Learning",
+            "Python",
+            "FastAPI",
+            "Docker",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: Machine Learning, Python, FastAPI, Docker, JavaScript"
+    },
+    {
+        "candidate_id": "C255",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [
+            "React",
+            "JavaScript",
+            "TensorFlow",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: React, JavaScript, TensorFlow, NodeJS"
+    },
+    {
+        "candidate_id": "C256",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "SQL",
+            "python ",
+            "FastAPI",
+            "React"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: SQL, python , FastAPI, React"
+    },
+    {
+        "candidate_id": "C257",
+        "city": "Rawalpindi",
+        "years_exp": 0,
+        "raw_skills": [
+            "Node.js",
+            "Docker",
+            "Python",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: Node.js, Docker, Python, FastAPI"
+    },
+    {
+        "candidate_id": "C258",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [
+            "FastAPI",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: FastAPI, SQL"
+    },
+    {
+        "candidate_id": "C259",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: JavaScript"
+    },
+    {
+        "candidate_id": "C260",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: NodeJS"
+    },
+    {
+        "candidate_id": "C261",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [
+            "Docker",
+            "React",
+            "Machine Learning",
+            "NodeJS",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: Docker, React, Machine Learning, NodeJS, Node.js"
+    },
+    {
+        "candidate_id": "C262",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": [
+            "FastAPI",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: FastAPI, SQL"
+    },
+    {
+        "candidate_id": "C263",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 0 years of experience. Skills: JavaScript"
+    },
+    {
+        "candidate_id": "C264",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "TensorFlow",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: TensorFlow, Machine Learning"
+    },
+    {
+        "candidate_id": "C265",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "Machine Learning",
+            "FastAPI",
+            "React"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: Machine Learning, FastAPI, React"
+    },
+    {
+        "candidate_id": "C266",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "Machine Learning",
+            "python "
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Machine Learning, python "
+    },
+    {
+        "candidate_id": "C267",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "Docker",
+            "FastAPI",
+            "Python"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: Docker, FastAPI, Python"
+    },
+    {
+        "candidate_id": "C268",
+        "city": "Rawalpindi",
+        "years_exp": 3,
+        "raw_skills": [
+            "Python",
+            "NodeJS",
+            "React",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: Python, NodeJS, React, FastAPI"
+    },
+    {
+        "candidate_id": "C269",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": [
+            "FastAPI",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: FastAPI, SQL"
+    },
+    {
+        "candidate_id": "C270",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "Machine Learning",
+            "JavaScript",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: Machine Learning, JavaScript, Node.js"
+    },
+    {
+        "candidate_id": "C271",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "React",
+            "Docker",
+            "Node.js",
+            "SQL",
+            "Python"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: React, Docker, Node.js, SQL, Python"
+    },
+    {
+        "candidate_id": "C272",
+        "city": "Peshawar",
+        "years_exp": 5,
+        "raw_skills": [
+            "Python",
+            "TensorFlow",
+            "python "
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: Python, TensorFlow, python "
+    },
+    {
+        "candidate_id": "C273",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": [
+            "Node.js",
+            "Machine Learning",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Node.js, Machine Learning, NodeJS"
+    },
+    {
+        "candidate_id": "C274",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [
+            "Python",
+            "SQL",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Python, SQL, JavaScript"
+    },
+    {
+        "candidate_id": "C275",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C276",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: Machine Learning"
+    },
+    {
+        "candidate_id": "C277",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [],
+        "resume_text": "Software developer with 6 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C278",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "SQL",
+            "React",
+            "NodeJS",
+            "JavaScript",
+            "Python"
+        ],
+        "resume_text": "Software developer with 8 years of experience. Skills: SQL, React, NodeJS, JavaScript, Python"
+    },
+    {
+        "candidate_id": "C279",
+        "city": "Rawalpindi",
+        "years_exp": 2,
+        "raw_skills": [
+            "Docker",
+            "React",
+            "SQL",
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: Docker, React, SQL, NodeJS"
+    },
+    {
+        "candidate_id": "C280",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [],
+        "resume_text": "Software developer with 2 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C281",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: JavaScript"
+    },
+    {
+        "candidate_id": "C282",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "NodeJS"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: NodeJS"
+    },
+    {
+        "candidate_id": "C283",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": [
+            "Node.js",
+            "TensorFlow",
+            "SQL",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: Node.js, TensorFlow, SQL, Docker"
+    },
+    {
+        "candidate_id": "C284",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [],
+        "resume_text": "Software developer with 7 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C285",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [
+            "FastAPI",
+            "NodeJS",
+            "Python",
+            "SQL",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 1 years of experience. Skills: FastAPI, NodeJS, Python, SQL, Node.js"
+    },
+    {
+        "candidate_id": "C286",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": [
+            "TensorFlow",
+            "Python",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: TensorFlow, Python, Node.js"
+    },
+    {
+        "candidate_id": "C287",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [],
+        "resume_text": "Software developer with 1 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C288",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "Docker",
+            "Machine Learning",
+            "TensorFlow",
+            "Python"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: Docker, Machine Learning, TensorFlow, Python"
+    },
+    {
+        "candidate_id": "C289",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "React",
+            "SQL",
+            "TensorFlow",
+            "JavaScript",
+            "Python"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: React, SQL, TensorFlow, JavaScript, Python"
+    },
+    {
+        "candidate_id": "C290",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "python ",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: python , Docker"
+    },
+    {
+        "candidate_id": "C291",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "TensorFlow"
+        ],
+        "resume_text": "Software developer with 7 years of experience. Skills: TensorFlow"
+    },
+    {
+        "candidate_id": "C292",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "Node.js",
+            "JavaScript",
+            "SQL",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 4 years of experience. Skills: Node.js, JavaScript, SQL, Docker"
+    },
+    {
+        "candidate_id": "C293",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [
+            "SQL",
+            "Node.js",
+            "Python"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: SQL, Node.js, Python"
+    },
+    {
+        "candidate_id": "C294",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "python ",
+            "Docker"
+        ],
+        "resume_text": "Software developer with 6 years of experience. Skills: python , Docker"
+    },
+    {
+        "candidate_id": "C295",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [
+            "NodeJS",
+            "Node.js"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: NodeJS, Node.js"
+    },
+    {
+        "candidate_id": "C296",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [],
+        "resume_text": "Software developer with 2 years of experience. Skills: "
+    },
+    {
+        "candidate_id": "C297",
+        "city": "Peshawar",
+        "years_exp": 2,
+        "raw_skills": [
+            "NodeJS",
+            "Machine Learning"
+        ],
+        "resume_text": "Software developer with 2 years of experience. Skills: NodeJS, Machine Learning"
+    },
+    {
+        "candidate_id": "C298",
+        "city": "Rawalpindi",
+        "years_exp": 5,
+        "raw_skills": [
+            "python ",
+            "FastAPI",
+            "Docker",
+            "Machine Learning",
+            "SQL"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: python , FastAPI, Docker, Machine Learning, SQL"
+    },
+    {
+        "candidate_id": "C299",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [
+            "NodeJS",
+            "Docker",
+            "python ",
+            "Machine Learning",
+            "FastAPI"
+        ],
+        "resume_text": "Software developer with 5 years of experience. Skills: NodeJS, Docker, python , Machine Learning, FastAPI"
+    },
+    {
+        "candidate_id": "C300",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "FastAPI",
+            "JavaScript"
+        ],
+        "resume_text": "Software developer with 3 years of experience. Skills: FastAPI, JavaScript"
+    }
+]
