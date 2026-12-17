@@ -68,11 +68,25 @@ def extract_skills(text: str) -> dict[str, list[str]]:
                 + r"(?![A-Za-z0-9_+#.])"
             )
 
-            matches = re.finditer(
-                pattern,
-                text,
-                flags=re.IGNORECASE
+            matches = list(
+                re.finditer(
+                    pattern,
+                    text,
+                    flags=re.IGNORECASE
+                )
             )
+
+            # Avoid detecting "js" inside the phrase "node js"
+            # as a separate JavaScript skill.
+            if canonical == "javascript":
+                matches = [
+                    match for match in matches
+                    if not re.search(
+                        r"\bnode\s+$",
+                        text[:match.start()],
+                        flags=re.IGNORECASE
+                    )
+                ]
 
             for match in matches:
                 canonical_skills.add(canonical)
