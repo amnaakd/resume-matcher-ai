@@ -117,3 +117,10 @@ def test_r_does_not_match_inside_words():
 def test_ai_does_not_match_inside_email():
     result = extract_skills("I have experience with email communication")
     assert "artificial-intelligence" not in result["canonical_skills"]
+
+
+def test_node_js_does_not_match_javascript():
+    result = extract_skills("I work with node js")
+
+    assert "nodejs" in result["canonical_skills"]
+    assert "javascript" not in result["canonical_skills"]
