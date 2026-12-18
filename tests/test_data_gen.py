@@ -1,5 +1,3 @@
-import json
-from pathlib import Path
 from src.matcher.data_gen import generate_dataset
 
 

@@ -1,7 +1,8 @@
 import json
 import math
-from pathlib import Path
 from collections import defaultdict
+from pathlib import Path
+
 from src.matcher.ranking.hybrid_matcher import rank_candidate
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -29,10 +30,7 @@ def deduplicate_outcomes(outcomes):
     for outcome in outcomes:
         key = (outcome["candidate_id"], outcome["job_id"])
 
-        if key not in latest_records:
-            latest_records[key] = outcome
-
-        elif outcome["applied_at"] > latest_records[key]["applied_at"]:
+        if key not in latest_records or outcome["applied_at"] > latest_records[key]["applied_at"]:
             latest_records[key] = outcome
 
     return list(latest_records.values())

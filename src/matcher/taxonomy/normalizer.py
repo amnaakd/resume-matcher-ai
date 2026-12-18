@@ -6,7 +6,6 @@ from pathlib import Path
 
 from pydantic import BaseModel
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 TAXONOMY_PATH = PROJECT_ROOT / "data" / "taxonomy.json"
 
@@ -31,7 +30,7 @@ def load_taxonomy() -> dict[str, list[str]]:
         taxonomy = json.load(file)
 
     if not isinstance(taxonomy, dict):
-        raise ValueError("Taxonomy must be a JSON object.")
+        raise TypeError("Taxonomy must be a JSON object.")
 
     return taxonomy
 
