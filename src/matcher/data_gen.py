@@ -1,9 +1,8 @@
 
 import json
 import random
-from pathlib import Path
 from datetime import date, timedelta
-
+from pathlib import Path
 
 # Available cities for synthetic candidates
 cities = [

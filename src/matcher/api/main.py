@@ -1,3 +1,4 @@
+
 import json
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -19,6 +20,7 @@ from src.matcher.ranking.hybrid_matcher import (
     load_ranking_config,
     rank_candidate,
 )
+from src.matcher.safety.guardrails import sanitize_resume_text
 from src.matcher.taxonomy.normalizer import load_taxonomy
 
 MODEL_VERSION = "hybrid-v1.0"
@@ -62,8 +64,6 @@ async def lifespan(app: FastAPI):
 
     yield
 
-    # Application shutdown cleanup can go here.
-
 
 app = FastAPI(
     title="Resume Matching API",
@@ -85,13 +85,9 @@ class MatchRequest(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True)
 
     candidate_resume: StrictStr = Field(min_length=1, max_length=51200)
-
     candidate_years_exp: float = Field(ge=0, le=60, allow_inf_nan=False)
-
     job_title: StrictStr = Field(min_length=1, max_length=200)
-
     required_skills: list[StrictStr] = Field(max_length=100)
-
     preferred_skills: list[StrictStr] = Field(max_length=100)
 
     @field_validator("candidate_resume")
@@ -136,12 +132,19 @@ class MatchResponse(BaseModel):
 async def match_candidate(payload: MatchRequest, request: Request):
     start_time = perf_counter()
 
+    # Sanitize resume before sending it to the ranking engine.
+    sanitized_resume = sanitize_resume_text(payload.candidate_resume)
+
+    clean_resume = sanitized_resume["sanitized_text"].replace(
+        "[REMOVED_INJECTION]", ""
+    )
+
     job_description = " ".join(
         [payload.job_title] + payload.required_skills + payload.preferred_skills
     )
 
     result = rank_candidate(
-        resume_text=payload.candidate_resume,
+        resume_text=clean_resume,
         job_description=job_description,
         mandatory_skills=payload.required_skills,
         preferred_skills=payload.preferred_skills,
