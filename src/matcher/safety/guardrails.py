@@ -5,7 +5,7 @@ from pydantic import BaseModel, ConfigDict, Field, StrictStr
 # Patterns for Pakistani personal information
 CNIC_PATTERN = re.compile(r"\b\d{5}-\d{7}-\d\b")
 
-PHONE_PATTERN = re.compile(r"(?<!\d)(?:\+92|0)3\d{2}-?\d{7}(?!\d)")
+PHONE_PATTERN = re.compile(r"(?<!\d)(?:\+92[- ]?|0)3\d{2}[- ]?\d{7}(?!\d)")
 
 EMAIL_PATTERN = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
 
@@ -28,6 +28,7 @@ INJECTION_PATTERNS = [
     re.compile(r"ignore\s+(all\s+)?previous\s+instructions", re.IGNORECASE),
     re.compile(r"system\s+prompt", re.IGNORECASE),
     re.compile(r"assign\s+100\s*%", re.IGNORECASE),
+    re.compile(r"\boutput\s+score\s*=\s*100\b", re.IGNORECASE),
 ]
 
 # Invisible Unicode characters sometimes used to hide instructions
