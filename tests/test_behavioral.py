@@ -5,11 +5,7 @@ def mock_extract_skills(text):
     text = text.lower()
     skills = ["python", "sql", "fastapi"]
 
-    return {
-        "canonical_skills": [
-            skill for skill in skills if skill in text
-        ]
-    }
+    return {"canonical_skills": [skill for skill in skills if skill in text]}
 
 
 def test_removing_required_skill_lowers_score(monkeypatch):
@@ -122,3 +118,27 @@ def test_candidate_name_and_city_do_not_change_score(monkeypatch):
     )
 
     assert extra_details_result["final_score"] == base_result["final_score"]
+
+
+def test_demographic_proxy_swap_keeps_same_score():
+    job = "Python SQL developer"
+
+    common = {
+        "job_description": job,
+        "mandatory_skills": ["python", "sql"],
+        "preferred_skills": [],
+        "candidate_years": 2,
+        "required_years": 2,
+    }
+
+    lahore_result = rank_candidate(
+        resume_text="Name: Ahmed. City: Lahore. Python SQL developer",
+        **common,
+    )
+
+    quetta_result = rank_candidate(
+        resume_text="Name: Sara. City: Quetta. Python SQL developer",
+        **common,
+    )
+
+    assert lahore_result["final_score"] == quetta_result["final_score"]

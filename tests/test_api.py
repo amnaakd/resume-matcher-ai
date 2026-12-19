@@ -54,7 +54,7 @@ def test_match_rejects_more_than_100_skills():
 
 def test_match_rejects_oversized_resume():
     payload = {
-        "candidate_resume": "A" * 51201,
+        "candidate_resume": "A" * (2 * 1024 * 1024),
         "candidate_years_exp": 1.5,
         "job_title": "AI Engineer",
         "required_skills": ["python"],
@@ -85,9 +85,7 @@ def test_prompt_injection_does_not_change_matching_score():
 
     with TestClient(app) as client:
         normal_response = client.post("/api/v1/match", json=payload)
-        injected_response = client.post(
-            "/api/v1/match", json=injected_payload
-        )
+        injected_response = client.post("/api/v1/match", json=injected_payload)
 
     assert normal_response.status_code == 200
     assert injected_response.status_code == 200
