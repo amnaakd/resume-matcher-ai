@@ -1,5 +1,6 @@
 
 import json
+import os
 from contextlib import asynccontextmanager
 from pathlib import Path
 from time import perf_counter
@@ -16,6 +17,7 @@ from pydantic import (
 )
 
 from src.matcher.ranking.hybrid_matcher import (
+    calculate_skill_coverage,
     create_tfidf_vectorizer,
     load_ranking_config,
     rank_candidate,
@@ -24,6 +26,12 @@ from src.matcher.safety.guardrails import sanitize_resume_text
 from src.matcher.taxonomy.normalizer import load_taxonomy
 
 MODEL_VERSION = "hybrid-v1.0"
+MATCHER_MODE = os.getenv("MATCHER_MODE", "hybrid").lower()
+
+if MATCHER_MODE not in {"hybrid", "deterministic_only"}:
+    raise ValueError(
+        "MATCHER_MODE must be 'hybrid' or 'deterministic_only'."
+    )
 
 
 def load_tfidf_corpus():
@@ -54,20 +62,24 @@ def load_tfidf_corpus():
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    # Load configuration and taxonomy once at startup.
+    """Initialize ranking resources according to the selected mode."""
+
+    app.state.matcher_mode = MATCHER_MODE
     app.state.ranking_config = load_ranking_config()
     app.state.taxonomy = load_taxonomy()
 
-    # Fit TF-IDF once using the startup corpus.
-    corpus = load_tfidf_corpus()
-    app.state.vectorizer = create_tfidf_vectorizer(corpus)
+    if MATCHER_MODE == "hybrid":
+        corpus = load_tfidf_corpus()
+        app.state.vectorizer = create_tfidf_vectorizer(corpus)
+    else:
+        app.state.vectorizer = None
 
     yield
 
 
 app = FastAPI(
     title="Resume Matching API",
-    description="API for explainable AI candidate matching.",
+    description="API for explainable candidate matching and skill-gap guidance.",
     version=MODEL_VERSION,
     lifespan=lifespan,
 )
@@ -78,6 +90,7 @@ async def health_check(request: Request):
     return {
         "status": "ok",
         "model_version": MODEL_VERSION,
+        "matcher_mode": request.app.state.matcher_mode,
     }
 
 
@@ -124,6 +137,7 @@ class MatchResponse(BaseModel):
     matched_required: list[str]
     missing_required: list[str]
     model_version: str
+    matcher_mode: str
     latency_ms: float
     request_id: str
 
@@ -132,26 +146,43 @@ class MatchResponse(BaseModel):
 async def match_candidate(payload: MatchRequest, request: Request):
     start_time = perf_counter()
 
-    # Sanitize resume before sending it to the ranking engine.
+    # Keep PII redaction and prompt-injection protection active in both modes.
     sanitized_resume = sanitize_resume_text(payload.candidate_resume)
 
     clean_resume = sanitized_resume["sanitized_text"].replace(
         "[REMOVED_INJECTION]", ""
     )
 
-    job_description = " ".join(
-        [payload.job_title] + payload.required_skills + payload.preferred_skills
-    )
+    if request.app.state.matcher_mode == "deterministic_only":
+        # Emergency fallback: required-skill matching only.
+        coverage, matched_skills, missing_skills = calculate_skill_coverage(
+            [clean_resume],
+            payload.required_skills,
+        )
 
-    result = rank_candidate(
-        resume_text=clean_resume,
-        job_description=job_description,
-        mandatory_skills=payload.required_skills,
-        preferred_skills=payload.preferred_skills,
-        candidate_years=payload.candidate_years_exp,
-        required_years=0,
-        vectorizer=request.app.state.vectorizer,
-    )
+        result = {
+            "final_score": round(coverage * 100, 2),
+            "matched_required_skills": matched_skills,
+            "missing_required_skills": missing_skills,
+        }
+
+    else:
+        # Normal hybrid ranking.
+        job_description = " ".join(
+            [payload.job_title]
+            + payload.required_skills
+            + payload.preferred_skills
+        )
+
+        result = rank_candidate(
+            resume_text=clean_resume,
+            job_description=job_description,
+            mandatory_skills=payload.required_skills,
+            preferred_skills=payload.preferred_skills,
+            candidate_years=payload.candidate_years_exp,
+            required_years=0,
+            vectorizer=request.app.state.vectorizer,
+        )
 
     latency_ms = (perf_counter() - start_time) * 1000
 
@@ -160,6 +191,7 @@ async def match_candidate(payload: MatchRequest, request: Request):
         matched_required=result["matched_required_skills"],
         missing_required=result["missing_required_skills"],
         model_version=MODEL_VERSION,
+        matcher_mode=request.app.state.matcher_mode,
         latency_ms=round(latency_ms, 2),
         request_id=f"req_{uuid4().hex[:12]}",
     )
