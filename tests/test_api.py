@@ -8,7 +8,11 @@ def test_health_check():
         response = client.get("/healthz")
 
     assert response.status_code == 200
-    assert response.json() == {"status": "ok", "model_version": "hybrid-v1.0"}
+    assert response.json() == {
+    "status": "ok",
+    "model_version": "hybrid-v1.0",
+    "matcher_mode": "hybrid",
+}
 
 
 def test_match_candidate():
@@ -119,3 +123,24 @@ def test_match_rejects_malformed_payload():
         response = client.post("/api/v1/match", json=payload)
 
     assert response.status_code == 422
+def test_deterministic_fallback_uses_required_skill_coverage():
+    payload = {
+        "candidate_resume": "Python developer with Python experience.",
+        "job_title": "Python Developer",
+        "required_skills": ["Python", "Docker"],
+        "preferred_skills": [],
+        "candidate_years_exp": 1,
+    }
+
+    with TestClient(app) as client:
+        app.state.matcher_mode = "deterministic_only"
+        app.state.vectorizer = None
+
+        response = client.post("/api/v1/match", json=payload)
+
+    assert response.status_code == 200, response.json()
+    data = response.json()
+    assert data["matcher_mode"] == "deterministic_only"
+    assert data["score"] == 50.0
+    assert "python" in data["matched_required"]
+    assert "docker" in data["missing_required"]
