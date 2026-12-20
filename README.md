@@ -115,7 +115,7 @@ Review [MODEL_CARD.md](MODEL_CARD.md) for intended use, limitations, and evaluat
 
 ## Release
 
-Current release: `v1.0.0` (release preparation in progress).
+Current release: `v1.0.0`
 
 ## Demo
 
